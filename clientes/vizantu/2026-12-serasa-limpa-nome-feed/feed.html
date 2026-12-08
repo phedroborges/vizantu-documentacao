@@ -42,124 +42,38 @@ p.lead{font-size:38px;line-height:1.35;font-weight:500}
 .src{font-size:20px;opacity:.7;margin-top:16px;font-weight:500}
 table{width:100%;border-collapse:separate;border-spacing:0 10px;font-size:32px;font-weight:700}
 td{background:#fff;color:var(--pink);padding:15px 30px}td:first-child{border-radius:18px 0 0 18px}td:last-child{border-radius:0 18px 18px 0;text-align:right;font-weight:900}
+
+.sub{font-size:36px;line-height:1.35;font-weight:500;margin-top:30px}
+.light .sub{color:#6b5a74}
+.cta{margin-top:auto;display:flex;justify-content:space-between;align-items:center}
+.cta .chip{font-size:32px;padding:20px 40px}
+.cta .dots{color:inherit}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;gap:24px;margin:34px 0}
+.note{font-size:24px;opacity:.8;font-weight:500;line-height:1.3}
+.row{display:flex;gap:26px;align-items:flex-start;font-size:35px;line-height:1.25;font-weight:600}
+.row .ic{flex:0 0 62px;height:62px;border-radius:20px;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900}
+.pink .row .ic{background:#fff;color:var(--pink)}
+.purple .row .ic{background:var(--pink)}
+.row small{display:block;font-size:29px;font-weight:500;color:#6b5a74;margin-top:4px}
 </style>
 </head>
-<body>
-
-<!-- 01 CAPA -->
-<section class="post pink" id="p01">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Serasa Limpa Nome · Parceiros</div>
-  <h1 style="font-size:132px;margin-top:150px">Cliente em atraso <span style="background:var(--purple);padding:0 18px;border-radius:20px">não precisa</span> virar prejuízo.</h1>
-  <p class="lead" style="margin-top:56px;max-width:820px">Recupere o que a sua empresa tem a receber, com a plataforma de cobrança do Serasa.</p>
-  <div class="foot"><span>Deslize →</span><span class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
-</section>
-
-<!-- 02 PARA QUEM -->
-<section class="post light" id="p02">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Para quem é</div>
-  <h1 style="font-size:96px;margin-top:40px">Se você <span class="hl">vende e recebe depois</span>, isso é para você.</h1>
-  <div class="list" style="margin-top:56px">
-    <div class="item"><div class="ic">1</div><div><b>Provedores de internet</b><br><span style="font-weight:500;color:#6b5a74">mensalidade em aberto, cliente que cancelou devendo</span></div></div>
-    <div class="item"><div class="ic">2</div><div><b>Academias</b><br><span style="font-weight:500;color:#6b5a74">aluno que trancou e deixou parcelas para trás</span></div></div>
-    <div class="item"><div class="ic">3</div><div><b>Condomínios</b><br><span style="font-weight:500;color:#6b5a74">taxas atrasadas que pesam no caixa</span></div></div>
-    <div class="item"><div class="ic">4</div><div><b>Empresas de tecnologia</b><br><span style="font-weight:500;color:#6b5a74">assinaturas e licenças vencidas</span></div></div>
-  </div>
-  <div class="foot"><span>Pessoa física e jurídica</span><span class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
-</section>
-
-<!-- 03 NUMEROS -->
-<section class="post purple" id="p03">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Números do Serasa Limpa Nome</div>
-  <h1 style="font-size:92px;margin-top:40px">Quem já usa, <span class="hl">recupera.</span></h1>
-  <div class="grid2" style="margin-top:56px">
-    <div class="stat" style="background:var(--pink)"><div class="n">R$ 5,8 bi</div><div class="l">recuperados com o Limpa Nome*</div></div>
-    <div class="stat" style="background:#fff;color:var(--pink)"><div class="n">+40,9 mi</div><div class="l">acordos fechados*</div></div>
-    <div class="stat" style="background:#fff;color:var(--pink)"><div class="n">+783</div><div class="l">empresas parceiras*</div></div>
-    <div class="stat" style="background:var(--pink)"><div class="n">90 mi</div><div class="l">de brasileiros cadastrados no Serasa</div></div>
-  </div>
-  <div class="src" style="font-size:22px">*Período de maio/23 a abril/24. Fonte: apresentação institucional Serasa Limpa Nome Parceiros.</div>
-  <div class="foot"><span></span><span class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></div>
-</section>
-
-<!-- 04 DOR / TIPOS DE DIVIDA -->
-<section class="post light" id="p04">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Qual dívida entra?</div>
-  <h1 style="font-size:100px;margin-top:40px">A partir de <span class="hl">1 dia</span> de atraso.</h1>
-  <p class="lead" style="margin-top:36px;color:#6b5a74">Você não precisa esperar o cliente ficar com o nome sujo para começar a cobrar.</p>
-  <div class="list" style="margin-top:46px">
-    <div class="card"><div style="font-size:34px;font-weight:900;color:var(--pink)">Em atraso</div><div style="font-size:30px;margin-top:6px;font-weight:500">a partir de 1 dia, sem negativação</div></div>
-    <div class="card"><div style="font-size:34px;font-weight:900;color:var(--pink)">Negativadas</div><div style="font-size:30px;margin-top:6px;font-weight:500">no Serasa ou em outros bureaus</div></div>
-    <div class="card"><div style="font-size:34px;font-weight:900;color:var(--pink)">Decursadas</div><div style="font-size:30px;margin-top:6px;font-weight:500">dívidas com mais de 5 anos</div></div>
-  </div>
-  <div class="foot"><span></span><span class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
-</section>
-
-<!-- 05 COMO FUNCIONA -->
-<section class="post pink" id="p05">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Como funciona</div>
-  <h1 style="font-size:96px;margin-top:40px">São <span class="hl">poucos passos</span> para começar.</h1>
-  <div class="list" style="margin-top:40px;gap:26px">
-    <div class="item"><div class="ic">1</div><div>Cadastre-se no Limpa Nome Parceiros</div></div>
-    <div class="item"><div class="ic">2</div><div>Consolide sua carteira de cobrança</div></div>
-    <div class="item"><div class="ic">3</div><div>Defina juros, multa, parcelas e desconto</div></div>
-    <div class="item"><div class="ic">4</div><div>Envie os dados das dívidas em um arquivo padrão</div></div>
-    <div class="item"><div class="ic">✓</div><div><b>Deixe com o Serasa.</b> Em minutos, as ofertas já estão disponíveis para o consumidor.</div></div>
-  </div>
-  <div class="foot"><span>Sem integração sistêmica: início imediato</span><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></div>
-</section>
-
-<!-- 06 REGUA -->
-<section class="post light" id="p06">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Régua de cobrança pelo Serasa</div>
-  <h1 style="font-size:92px;margin-top:40px">O Serasa cobra por você, <span class="hl">em cada etapa.</span></h1>
-  <div class="list" style="margin-top:40px;gap:20px">
-    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Nova dívida</b><div style="font-size:29px;margin-top:4px;font-weight:500">aviso ao consumidor e apresentação do Limpa Nome</div></div>
-    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Viu a oferta e não fechou</b><div style="font-size:29px;margin-top:4px;font-weight:500">novo estímulo para concluir o acordo</div></div>
-    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Acordo fechado</b><div style="font-size:29px;margin-top:4px;font-weight:500">boleto enviado e lembretes antes, no dia e após o vencimento</div></div>
-    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Acordo quebrado</b><div style="font-size:29px;margin-top:4px;font-weight:500">aviso e incentivo para renegociar</div></div>
-  </div>
-  <div class="foot"><span>E-mail · SMS · Push no app Serasa</span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></div>
-</section>
-
-<!-- 07 CUSTO -->
-<section class="post pink" id="p07">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Quanto custa?</div>
-  <h1 style="font-size:104px;margin-top:40px">Você só paga <span class="hl">quando receber.</span></h1>
-  <div style="display:flex;gap:16px;margin-top:38px;flex-wrap:wrap">
-    <span class="chip">Sem taxa de adesão</span><span class="chip">Sem mensalidade</span><span class="chip">Sem custo de boletos</span>
-  </div>
-  <p class="lead" style="margin-top:40px;font-size:32px">Comissão sobre o valor recebido, conforme a idade da dívida:</p>
-  <table style="margin-top:6px;font-size:28px">
-    <tr><td>Até 30 dias</td><td>3%</td></tr>
-    <tr><td>De 91 a 180 dias</td><td>10%</td></tr>
-    <tr><td>De 365 a 730 dias</td><td>22%</td></tr>
-    <tr><td>Acima de 1.461 dias</td><td>30%</td></tr>
-  </table>
-  <div class="src" style="margin-top:6px">Faixas intermediárias: 4% · 7% · 16% · 25% · 27%. Repasse toda segunda-feira.</div>
-  <div class="foot"><span></span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></div>
-</section>
-
-<!-- 08 CTA -->
-<section class="post purple" id="p08">
-  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
-  <div class="tag">Risco zero</div>
-  <h1 style="font-size:112px;margin-top:40px">Recuperar é <span class="hl">simples.</span> E está ao seu alcance.</h1>
-  <div class="list" style="margin-top:56px">
-    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Sem assinatura, sem volume mínimo</div></div>
-    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Você define desconto, juros e parcelas</div></div>
-    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Acompanhe tudo em tempo real</div></div>
-    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Acordo em menos de 3 minutos, 24h por dia</div></div>
-  </div>
-  <div style="margin-top:50px"><span class="chip" style="font-size:34px;padding:22px 44px">Quero recuperar minhas dívidas</span></div>
-  <div class="foot"><span>serasa.com.br/parceiros</span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></div>
-</section>
-
-</body>
-</html>
+<body><section class="post pink" id="p01"><div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div><div class="tag">Serasa Limpa Nome · Parceiros</div>
+<h1 style="font-size:124px;margin-top:36px">Cliente em atraso <span class="hl">não precisa</span> virar prejuízo.</h1><p class="sub">Recupere o que a sua empresa tem a receber, com a plataforma de cobrança do Serasa.</p>
+<div class="body"></div>
+<div class="cta"><span class="chip">Deslize para ver como funciona →</span><span class="dots"><i class="on"></i><i></i><i></i><i></i><i></i></span></div></section>
+<section class="post light" id="p02"><div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div><div class="tag">Para quem é</div>
+<h1 style="font-size:92px;margin-top:36px">Se você vende e <span class="hl">recebe depois</span>, isso é para você.</h1><p class="sub">Serve para pessoa física e jurídica, com ou sem negativação.</p>
+<div class="body"><div class="row"><div class="ic">1</div><div><b>Provedores de internet</b><small>mensalidade em aberto, cliente que cancelou devendo</small></div></div><div class="row"><div class="ic">2</div><div><b>Academias</b><small>aluno que trancou e deixou parcelas para trás</small></div></div><div class="row"><div class="ic">3</div><div><b>Condomínios</b><small>taxas atrasadas que pesam no caixa</small></div></div><div class="row"><div class="ic">4</div><div><b>Empresas de tecnologia</b><small>assinaturas e licenças vencidas</small></div></div></div>
+<div class="cta"><span class="chip">Reconheceu o seu caso? Continue →</span><span class="dots"><i></i><i class="on"></i><i></i><i></i><i></i></span></div></section>
+<section class="post pink" id="p03"><div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div><div class="tag">Como funciona</div>
+<h1 style="font-size:88px;margin-top:36px">Poucos passos para <span class="hl">começar a recuperar.</span></h1><p class="sub">Entram dívidas a partir de 1 dia de atraso, negativadas (no Serasa ou em outros bureaus) e decursadas (mais de 5 anos).</p>
+<div class="body"><div class="row"><div class="ic">1</div><div>Cadastre-se no Limpa Nome Parceiros</div></div><div class="row"><div class="ic">2</div><div>Consolide sua carteira de cobrança</div></div><div class="row"><div class="ic">3</div><div>Defina juros, multa, parcelas e desconto</div></div><div class="row"><div class="ic">4</div><div>Envie os dados das dívidas em um arquivo padrão</div></div><div class="row"><div class="ic">5</div><div><b>Deixe com o Serasa:</b> em minutos, as ofertas já ficam disponíveis</div></div></div><div class="note" style="margin-bottom:26px">Sem integração sistêmica, início imediato. A régua de cobrança é feita pelo Serasa.</div>
+<div class="cta"><span class="chip">Veja quanto custa →</span><span class="dots"><i></i><i></i><i class="on"></i><i></i><i></i></span></div></section>
+<section class="post pink" id="p04"><div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div><div class="tag">Quanto custa?</div>
+<h1 style="font-size:96px;margin-top:36px">Você só paga <span class="hl">quando receber.</span></h1><p class="sub">Sem taxa de adesão, sem mensalidade e sem custo de boletos. A comissão incide só sobre o valor recebido e varia conforme a idade da dívida.</p>
+<div class="body"><table style="font-size:30px"><tr><td>Até 30 dias</td><td>3%</td></tr><tr><td>De 91 a 180 dias</td><td>10%</td></tr><tr><td>De 365 a 730 dias</td><td>22%</td></tr><tr><td>Acima de 1.461 dias</td><td>30%</td></tr></table></div><div class="note" style="margin-bottom:26px">Faixas intermediárias: 4%, 7%, 16%, 25% e 27%. O repasse cai toda segunda-feira.</div>
+<div class="cta"><span class="chip">Chegou a hora de recuperar →</span><span class="dots"><i></i><i></i><i></i><i class="on"></i><i></i></span></div></section>
+<section class="post purple" id="p05"><div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div><div class="tag">Risco zero</div>
+<h1 style="font-size:96px;margin-top:36px">Recuperar é <span class="hl">simples</span> e está ao seu alcance.</h1><p class="sub">Mais de 783 empresas parceiras e R$ 5,8 bi recuperados de maio/23 a abril/24.</p>
+<div class="body"><div class="row"><div class="ic">✓</div><div>Sem assinatura e sem volume mínimo</div></div><div class="row"><div class="ic">✓</div><div>Você define desconto, juros e parcelas</div></div><div class="row"><div class="ic">✓</div><div>Acompanhe tudo em tempo real</div></div><div class="row"><div class="ic">✓</div><div>Acordo fechado em menos de 3 minutos, 24h por dia</div></div></div><div class="note" style="margin-bottom:26px">serasa.com.br/parceiros · Números de maio/23 a abril/24, fonte: apresentação institucional Serasa Limpa Nome Parceiros.</div>
+<div class="cta"><span class="chip">Quero recuperar minhas dívidas</span><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i></span></div></section></body></html>
