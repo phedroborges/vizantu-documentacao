@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+:root{--pink:#E6007E;--pink-d:#C4006B;--pink-l:#FFE3F1;--purple:#5B1A6E;--ink:#2B1235;--bg:#F6F2F5;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:'Inter',sans-serif;color:var(--ink)}
+.post{width:1080px;height:1350px;position:relative;overflow:hidden;padding:90px 84px;display:flex;flex-direction:column;margin:0 auto 40px}
+.pink{background:var(--pink);color:#fff}
+.light{background:var(--bg)}
+.purple{background:var(--purple);color:#fff}
+.tag{font-size:26px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.pink .tag,.purple .tag{color:#fff;opacity:.85}
+.light .tag{color:var(--pink)}
+h1{font-weight:900;line-height:1.02;letter-spacing:-.03em}
+.sq{position:absolute;border-radius:22%;z-index:0}
+.post>*:not(.sq){position:relative;z-index:1}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600}
+.pink .foot,.purple .foot{color:#fff;opacity:.9}
+.light .foot{color:#8a7a92}
+.dots{display:flex;gap:10px}.dots i{width:14px;height:14px;border-radius:50%;background:currentColor;opacity:.3}.dots i.on{opacity:1}
+.chip{display:inline-block;background:#fff;color:var(--pink);font-weight:800;font-size:28px;padding:14px 30px;border-radius:60px}
+.light .chip{background:var(--pink);color:#fff}
+p.lead{font-size:38px;line-height:1.35;font-weight:500}
+.hl{color:var(--pink)}.pink .hl{color:#fff;background:var(--purple);padding:0 14px;border-radius:12px}
+.purple .hl{color:#FF7CC1}
+/* squares motif */
+.m1{width:150px;height:150px;background:#fff;opacity:.14;right:-30px;top:-30px}
+.m2{width:90px;height:90px;background:#fff;opacity:.2;right:150px;top:130px}
+.m3{width:50px;height:50px;background:#fff;opacity:.25;right:70px;top:250px}
+.light .m1,.light .m2,.light .m3{background:var(--pink);opacity:.12}
+.stat{border-radius:34px;padding:38px 40px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.stat .n{font-size:84px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.stat .l{font-size:27px;font-weight:600;margin-top:12px;line-height:1.25}
+.card{background:#fff;border-radius:34px;padding:40px 44px;box-shadow:0 6px 30px rgba(91,26,110,.08)}
+.list{display:flex;flex-direction:column;gap:22px;margin-top:10px;flex:1;justify-content:space-evenly;margin-bottom:30px}
+.item{display:flex;gap:26px;align-items:flex-start;font-size:36px;line-height:1.28;font-weight:600}
+.item .ic{flex:0 0 64px;height:64px;border-radius:20px;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900}
+.pink .item .ic{background:#fff;color:var(--pink)}
+.src{font-size:20px;opacity:.7;margin-top:16px;font-weight:500}
+table{width:100%;border-collapse:separate;border-spacing:0 10px;font-size:32px;font-weight:700}
+td{background:#fff;color:var(--pink);padding:15px 30px}td:first-child{border-radius:18px 0 0 18px}td:last-child{border-radius:0 18px 18px 0;text-align:right;font-weight:900}
+</style>
+</head>
+<body>
+
+<!-- 01 CAPA -->
+<section class="post pink" id="p01">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Serasa Limpa Nome · Parceiros</div>
+  <h1 style="font-size:132px;margin-top:150px">Cliente em atraso <span style="background:var(--purple);padding:0 18px;border-radius:20px">não precisa</span> virar prejuízo.</h1>
+  <p class="lead" style="margin-top:56px;max-width:820px">Recupere o que a sua empresa tem a receber, com a plataforma de cobrança do Serasa.</p>
+  <div class="foot"><span>Deslize →</span><span class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 02 PARA QUEM -->
+<section class="post light" id="p02">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Para quem é</div>
+  <h1 style="font-size:96px;margin-top:40px">Se você <span class="hl">vende e recebe depois</span>, isso é para você.</h1>
+  <div class="list" style="margin-top:56px">
+    <div class="item"><div class="ic">1</div><div><b>Provedores de internet</b><br><span style="font-weight:500;color:#6b5a74">mensalidade em aberto, cliente que cancelou devendo</span></div></div>
+    <div class="item"><div class="ic">2</div><div><b>Academias</b><br><span style="font-weight:500;color:#6b5a74">aluno que trancou e deixou parcelas para trás</span></div></div>
+    <div class="item"><div class="ic">3</div><div><b>Condomínios</b><br><span style="font-weight:500;color:#6b5a74">taxas atrasadas que pesam no caixa</span></div></div>
+    <div class="item"><div class="ic">4</div><div><b>Empresas de tecnologia</b><br><span style="font-weight:500;color:#6b5a74">assinaturas e licenças vencidas</span></div></div>
+  </div>
+  <div class="foot"><span>Pessoa física e jurídica</span><span class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 03 NUMEROS -->
+<section class="post purple" id="p03">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Números do Serasa Limpa Nome</div>
+  <h1 style="font-size:92px;margin-top:40px">Quem já usa, <span class="hl">recupera.</span></h1>
+  <div class="grid2" style="margin-top:56px">
+    <div class="stat" style="background:var(--pink)"><div class="n">R$ 5,8 bi</div><div class="l">recuperados com o Limpa Nome*</div></div>
+    <div class="stat" style="background:#fff;color:var(--pink)"><div class="n">+40,9 mi</div><div class="l">acordos fechados*</div></div>
+    <div class="stat" style="background:#fff;color:var(--pink)"><div class="n">+783</div><div class="l">empresas parceiras*</div></div>
+    <div class="stat" style="background:var(--pink)"><div class="n">90 mi</div><div class="l">de brasileiros cadastrados no Serasa</div></div>
+  </div>
+  <div class="src" style="font-size:22px">*Período de maio/23 a abril/24. Fonte: apresentação institucional Serasa Limpa Nome Parceiros.</div>
+  <div class="foot"><span></span><span class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 04 DOR / TIPOS DE DIVIDA -->
+<section class="post light" id="p04">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Qual dívida entra?</div>
+  <h1 style="font-size:100px;margin-top:40px">A partir de <span class="hl">1 dia</span> de atraso.</h1>
+  <p class="lead" style="margin-top:36px;color:#6b5a74">Você não precisa esperar o cliente ficar com o nome sujo para começar a cobrar.</p>
+  <div class="list" style="margin-top:46px">
+    <div class="card"><div style="font-size:34px;font-weight:900;color:var(--pink)">Em atraso</div><div style="font-size:30px;margin-top:6px;font-weight:500">a partir de 1 dia, sem negativação</div></div>
+    <div class="card"><div style="font-size:34px;font-weight:900;color:var(--pink)">Negativadas</div><div style="font-size:30px;margin-top:6px;font-weight:500">no Serasa ou em outros bureaus</div></div>
+    <div class="card"><div style="font-size:34px;font-weight:900;color:var(--pink)">Decursadas</div><div style="font-size:30px;margin-top:6px;font-weight:500">dívidas com mais de 5 anos</div></div>
+  </div>
+  <div class="foot"><span></span><span class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 05 COMO FUNCIONA -->
+<section class="post pink" id="p05">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Como funciona</div>
+  <h1 style="font-size:96px;margin-top:40px">São <span class="hl">poucos passos</span> para começar.</h1>
+  <div class="list" style="margin-top:40px;gap:26px">
+    <div class="item"><div class="ic">1</div><div>Cadastre-se no Limpa Nome Parceiros</div></div>
+    <div class="item"><div class="ic">2</div><div>Consolide sua carteira de cobrança</div></div>
+    <div class="item"><div class="ic">3</div><div>Defina juros, multa, parcelas e desconto</div></div>
+    <div class="item"><div class="ic">4</div><div>Envie os dados das dívidas em um arquivo padrão</div></div>
+    <div class="item"><div class="ic">✓</div><div><b>Deixe com o Serasa.</b> Em minutos, as ofertas já estão disponíveis para o consumidor.</div></div>
+  </div>
+  <div class="foot"><span>Sem integração sistêmica: início imediato</span><span class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></div>
+</section>
+
+<!-- 06 REGUA -->
+<section class="post light" id="p06">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Régua de cobrança pelo Serasa</div>
+  <h1 style="font-size:92px;margin-top:40px">O Serasa cobra por você, <span class="hl">em cada etapa.</span></h1>
+  <div class="list" style="margin-top:40px;gap:20px">
+    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Nova dívida</b><div style="font-size:29px;margin-top:4px;font-weight:500">aviso ao consumidor e apresentação do Limpa Nome</div></div>
+    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Viu a oferta e não fechou</b><div style="font-size:29px;margin-top:4px;font-weight:500">novo estímulo para concluir o acordo</div></div>
+    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Acordo fechado</b><div style="font-size:29px;margin-top:4px;font-weight:500">boleto enviado e lembretes antes, no dia e após o vencimento</div></div>
+    <div class="card" style="padding:28px 40px"><b class="hl" style="font-size:32px">Acordo quebrado</b><div style="font-size:29px;margin-top:4px;font-weight:500">aviso e incentivo para renegociar</div></div>
+  </div>
+  <div class="foot"><span>E-mail · SMS · Push no app Serasa</span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></div>
+</section>
+
+<!-- 07 CUSTO -->
+<section class="post pink" id="p07">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Quanto custa?</div>
+  <h1 style="font-size:104px;margin-top:40px">Você só paga <span class="hl">quando receber.</span></h1>
+  <div style="display:flex;gap:16px;margin-top:38px;flex-wrap:wrap">
+    <span class="chip">Sem taxa de adesão</span><span class="chip">Sem mensalidade</span><span class="chip">Sem custo de boletos</span>
+  </div>
+  <p class="lead" style="margin-top:40px;font-size:32px">Comissão sobre o valor recebido, conforme a idade da dívida:</p>
+  <table style="margin-top:6px;font-size:28px">
+    <tr><td>Até 30 dias</td><td>3%</td></tr>
+    <tr><td>De 91 a 180 dias</td><td>10%</td></tr>
+    <tr><td>De 365 a 730 dias</td><td>22%</td></tr>
+    <tr><td>Acima de 1.461 dias</td><td>30%</td></tr>
+  </table>
+  <div class="src" style="margin-top:6px">Faixas intermediárias: 4% · 7% · 16% · 25% · 27%. Repasse toda segunda-feira.</div>
+  <div class="foot"><span></span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></div>
+</section>
+
+<!-- 08 CTA -->
+<section class="post purple" id="p08">
+  <div class="sq m1"></div><div class="sq m2"></div><div class="sq m3"></div>
+  <div class="tag">Risco zero</div>
+  <h1 style="font-size:112px;margin-top:40px">Recuperar é <span class="hl">simples.</span> E está ao seu alcance.</h1>
+  <div class="list" style="margin-top:56px">
+    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Sem assinatura, sem volume mínimo</div></div>
+    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Você define desconto, juros e parcelas</div></div>
+    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Acompanhe tudo em tempo real</div></div>
+    <div class="item"><div class="ic" style="background:var(--pink)">✓</div><div>Acordo em menos de 3 minutos, 24h por dia</div></div>
+  </div>
+  <div style="margin-top:50px"><span class="chip" style="font-size:34px;padding:22px 44px">Quero recuperar minhas dívidas</span></div>
+  <div class="foot"><span>serasa.com.br/parceiros</span><span class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></div>
+</section>
+
+</body>
+</html>
