@@ -5,7 +5,7 @@ segmento: "Pet shop e clínica veterinária"
 cidade: "Mineiros/GO"
 status_doc: parcial
 projeto_tarefas: "Casa Caramelo"
-atualizado_em: 2026-06-14
+atualizado_em: 2026-12-09
 ---
 
 # Casa Caramelo — Contexto do Cliente
@@ -82,11 +82,20 @@ atualizado_em: 2026-06-14
 - Evitar construir roteiros da Casa Caramelo em cima de promoção quando isso não for prática comum do cliente ou não houver histórico/postagens suficientes sobre promoções.
 - Para skits de experiência de compra, priorizar variedade, atendimento e descoberta de produtos em vez de promessa promocional.
 
+### Política de entregas
+
+- A partir de **16/12/2026**, as entregas da Casa Caramelo passam a ter a **taxa padrão do entregador, independentemente do valor da compra** (antes, a taxa variava conforme o valor).
+- Mensagem de posicionamento a manter na comunicação: o cliente continua com atendimento rápido e cuidado em cada pedido.
+
 ---
 
 ## 9. Histórico e entregas
 
-> A documentar.
+### Entregas
+
+| Data | Peça | Arquivo |
+|------|------|---------|
+| 2026-12-09 | Story E8 — Ajuste do material de entregas (aviso da nova taxa de entrega a partir de 16/12/2026). Formato 9:16, fundo roxo, cão com capacete roxo segurando saco de ração, título "aviso importante sobre as nossas entregas", assinatura "com aumor, Casa Caramelo!" | [story](2026-12-09-story-e8-aviso-entregas.png) |
 
 ---
 
