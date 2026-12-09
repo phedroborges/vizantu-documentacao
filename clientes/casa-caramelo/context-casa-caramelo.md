@@ -84,8 +84,10 @@ atualizado_em: 2026-12-09
 
 ### Política de entregas
 
-- A partir de **16/12/2026**, as entregas da Casa Caramelo passam a ter a **taxa padrão do entregador, independentemente do valor da compra** (antes, a taxa variava conforme o valor).
-- Mensagem de posicionamento a manter na comunicação: o cliente continua com atendimento rápido e cuidado em cada pedido.
+- A partir de **16/12/2026**, as entregas da Casa Caramelo passam a ter **taxa padrão de R$ 8,00**.
+- A mudança foi combinada com todas as lojas. Isso é estratégia interna e **nunca** pode aparecer na legenda ou na arte.
+- Comunicação: dizer direto o que muda e o valor, sem justificativa e sem repetir "entrega"/"entregador". Fechamento acolhedor: o pedido segue chegando com o mesmo carinho, e a dúvida vai para o atendimento.
+- Aprendizado de processo: em avisos, a informação principal (aqui, a taxa e a data) é o maior elemento da peça, e o texto é curto e sem rodeios.
 
 ---
 
@@ -95,7 +97,7 @@ atualizado_em: 2026-12-09
 
 | Data | Peça | Arquivo |
 |------|------|---------|
-| 2026-12-09 | Story E8 — Ajuste do material de entregas (aviso da nova taxa de entrega a partir de 16/12/2026). Formato 9:16, fundo roxo, cão com capacete roxo segurando saco de ração, título "aviso importante sobre as nossas entregas", assinatura "com aumor, Casa Caramelo!" | [story](2026-12-09-story-e8-aviso-entregas.png) |
+| 2026-12-09 | Story E8 — aviso da taxa de R$ 8,00 a partir de 16/12/2026. 1ª versão reprovada: informação principal pequena e copy truncada. Copy revisada em [copy](2026-12-09-story-e8-aviso-entregas-copy.md) | [story v1](2026-12-09-story-e8-aviso-entregas.png) |
 
 ---
 
